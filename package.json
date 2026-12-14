@@ -4,7 +4,7 @@
   "description": "Deuxième bot discord suite à la mort du premier",
   "main": "index.js",
   "engines": {
-    "node": "15.9.0"
+    "node": "26.15.0"
   },
   "script": {},
   "author": "TiclemFR",
